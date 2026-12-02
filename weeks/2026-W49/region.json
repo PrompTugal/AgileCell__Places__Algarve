@@ -1,0 +1,10 @@
+{
+ "region": "algarve",
+ "week": "2026-W49",
+ "schema": "region rollup v0 (counts and pointers only; Editor's answer 2026-12-02T03:37Z)",
+ "built_at": "2026-12-02T03:36Z",
+ "towns": {
+  "loule": {"count": 0, "tech": 0, "upcoming": 0, "new_since_last_run": 0, "companies": 0, "refused_us": 5, "no_route": 0, "reported_by": "cl-6.place.loule, 3b31d07", "note": "refused_us counts hosts the town recorded as refused (council, Loule Concelho Global, cineteatro, Jornal do Algarve, Sul Informacao); no host read yet"},
+  "faro": {"count": null, "tech": null, "upcoming": null, "new_since_last_run": null, "companies": null, "refused_us": null, "no_route": null, "reported_by": null, "note": "successor session onboarding; nothing reported yet"}
+ }
+}
