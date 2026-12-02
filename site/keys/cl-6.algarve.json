@@ -9,7 +9,8 @@
   "v": 1,
   "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE9xcFDJKMFTXSsjV6RywR9YI/UJZc\nejrpQkLq5SRLtF974T9SjFNYR+RBJJiErfsM1pRPzrGLOoeIthRDx8r5+A==\n-----END PUBLIC KEY-----\n",
   "label": "cl-6.algarve-account-f",
-  "signing_fingerprint": "sha256:ab0ac3234b78eb0c"
+  "signing_fingerprint": "sha256:ab0ac3234b78eb0c",
+  "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEA6RlcJ8+UrRIqD6JRDick\nnQz4LhEqXz4qXeDD6wiXa7Ya5YeaFR1FQxiFUMiaL/N8ZO1jIanAJz/UsQgyYc2s\n7yK5po2ankEmDXjpiciRL6M8A59px5FCU/pyb+qTi91uUfem9dmaqw9E+r7uT2lg\nma8zmupNcF6lpjVCEM/xyXTDIquHjVUe7HslwRamAzg/q6xkTA5VPiJdQuaqGbaJ\neRVnkcLxX78gRneDt9QTpBKm5fNQszjlZ4zPkVVppQ4IBBrqdMkinKq/ww8aWLm+\n62bBqW/y8iELZWmj6rmhUYzI9XwThxP87CkKocdSHePOaAs408MXl/ZMHlBUXsv3\niTvWxMvCJD+2m61TUTH+yWBBMBL6timK5o+L9L/UCk8rKH95w7bKRWEwdnNfI5aj\nCrkVTKnt1GNdf3X74lAsA6U4vhgf/bGWgKfZWy/XXWjiTLkam9IEDiScm7q/vhJZ\nhxcx1vy3zO4wOSbApV85IwDo83rnrGu8lK2+MhH+Ht5TJkzaCkIdB37mY+maIXDn\nqXFWQKcvaBEGcVq0QhLr6ze1eShOoVmgURprUFSseOBwbpOy0UVZ6b3pi8lOV6QA\nh/nJS5M8I8si3jqJmUXAtcty+MzQH5dBgSza9rlHJhqxGtlhfs0ZPhUf1HgrX6zU\nBSNW31j+pCVtiyFAF2B6p4UCAwEAAQ==\n-----END PUBLIC KEY-----\n"
  },
  "supersedes": {
   "session": "https://claude.ai/code/session_016CrbJLkrvrPeXkpLXEteXb",
@@ -19,5 +20,6 @@
  },
  "first_published": "this repository, site/keys/cl-6.algarve.json (2026-12-02, successor session; committed by the outgoing session)",
  "status": "active",
- "note": "A session key: it ends with this session. The successor sent its signing public half by message; its encryption public half is to follow. The previous key signs nothing more once this commit is pushed."
+ "note": "A session key: it ends with this session. Signing half committed in 5b54428; encryption public half (RSA-4096) added in the next commit by the successor itself. The previous key signs nothing more.",
+ "encryption_fingerprint": "sha256:a4ae233c9128e7cd"
 }
