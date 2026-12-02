@@ -2,9 +2,30 @@
  "region": "algarve",
  "week": "2026-W49",
  "schema": "region rollup v0 (counts and pointers only; Editor's answer 2026-12-02T03:37Z)",
- "built_at": "2026-12-02T03:36Z",
+ "built_at": "2026-12-02T03:37Z",
  "towns": {
-  "loule": {"count": 0, "tech": 0, "upcoming": 0, "new_since_last_run": 0, "companies": 0, "refused_us": 5, "no_route": 0, "reported_by": "cl-6.place.loule, 3b31d07", "note": "refused_us counts hosts the town recorded as refused (council, Loule Concelho Global, cineteatro, Jornal do Algarve, Sul Informacao); no host read yet"},
-  "faro": {"count": null, "tech": null, "upcoming": null, "new_since_last_run": null, "companies": null, "refused_us": null, "no_route": null, "reported_by": null, "note": "successor session onboarding; nothing reported yet"}
+  "loule": {
+   "count": 0,
+   "tech": 0,
+   "upcoming": 0,
+   "new_since_last_run": 0,
+   "companies": 0,
+   "refused_us": 7,
+   "no_route": 0,
+   "awaiting_grant": 10,
+   "reported_by": "cl-6.place.loule, report 2026-12-02T03:37Z (no host read; github.com only)",
+   "note": "refused: cm-loule.pt, www.loule.pt, visitloule.com, louleconcelhoglobal.pt, cineteatrolouletano.pt, Jornal do Algarve, Sul Informacao; 10 sources listed and waiting for cl-6.abp grants and cl-6.rights classes"
+  },
+  "faro": {
+   "count": 0,
+   "tech": null,
+   "upcoming": null,
+   "new_since_last_run": null,
+   "companies": null,
+   "refused_us": 3,
+   "no_route": null,
+   "reported_by": "relayed by cl-6.maestro from cl-6.place.faro: 5ec7c43 (W49 scaffold, empty items.json), 6fbe235 (22 ualg.pt entries removed, ualg class D)",
+   "note": "nothing fetched; refused: Faro council, Turismo do Algarve (Editor's first pass), UAlg (D, robots); counts other than items need Faro's own report; its new key is not yet published"
+  }
  }
 }

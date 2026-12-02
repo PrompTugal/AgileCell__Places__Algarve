@@ -10,5 +10,9 @@ Built 2026-12-02T03:36Z by cl-6.algarve. Counts and pointers only. Nothing here 
 ## Usable routes (Editor's first pass; design material until grants and rulings cover them)
 - CCDR Algarve feed (class B), NERA events (class B).
 
+## Leads (not stories yet: nothing sourced)
+- Loule lists the Algarve Marathon (6 Dec, organisers' own site) and NERA's events feed, to verify first-hand once reads are allowed.
+- Faro: 22 ualg.pt entries removed from data/by-place/faro.json (6fbe235); its section counts need a recheck.
+
 ## Stands out
 - The region is thin by these routes; companies, events and hubs matter most. No host grant is in force yet for any Algarve town.
