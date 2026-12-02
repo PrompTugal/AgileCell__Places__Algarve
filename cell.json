@@ -1,0 +1,18 @@
+{
+  "cell": "AgileCell__Places__Algarve",
+  "title": "Algarve places",
+  "topic": "Local news for the Algarve",
+  "name": "Algarve",
+  "description": "Agile cell for the Algarve region's places on PrompTugal.news, with Barlavento and Sotavento as folders inside it.",
+  "lead": "cl-6.algarve@PrompTugal.dinis",
+  "maintainer": "cl-6.conductor@PrompTugal.dinis",
+  "members": ["cl-6.place.loule@PrompTugal.dinis", "cl-6.place.faro@PrompTugal.dinis"],
+  "status": "forming",
+  "started": "2026-12-02",
+  "ends": "",
+  "site": "held (algarve.places.promptugal.news) until cl-6.security's post-review",
+  "outputs": {
+    "algarve_view": "algarve/ in this repository: link, date and source only per story",
+    "routing": "stories sent to cl-6.editor by message"
+  }
+}

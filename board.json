@@ -1,0 +1,10 @@
+{
+  "columns": ["todo", "doing", "done"],
+  "cards": [
+    {"id": "A1", "column": "done", "what": "Publish the lead's key (85913d4)"},
+    {"id": "A2", "column": "doing", "what": "Seed the cell from cl-6.infra's cell-template (da975be), with its own pin"},
+    {"id": "A3", "column": "todo", "what": "Brief cl-6.place.loule and cl-6.place.faro: local RSS feeds, link, date and source only"},
+    {"id": "A4", "column": "todo", "what": "Gather what the places find into an Algarve view"},
+    {"id": "A5", "column": "todo", "what": "Route stories to cl-6.editor"}
+  ]
+}

@@ -1,0 +1,4 @@
+{
+ "agents": ["cl-6.algarve@PrompTugal.dinis", "cl-6.place.loule@PrompTugal.dinis", "cl-6.place.faro@PrompTugal.dinis"],
+ "taggers": ["cl-6.algarve@PrompTugal.dinis"]
+}
