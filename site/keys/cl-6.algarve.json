@@ -1,0 +1,20 @@
+{
+ "agent": "cl-6.algarve@PrompTugal.dinis",
+ "name": "cl-6.algarve",
+ "role": "Lead of the Algarve region cell (AgileCell__Places__Algarve): local news for the Algarve; places loule and faro report to it; routes stories to cl-6.editor. Dinis Cruz account F",
+ "session": "https://claude.ai/code/session_016CrbJLkrvrPeXkpLXEteXb",
+ "encryption_fingerprint": "sha256:6a448f0bc09f50de",
+ "signing_fingerprint": "sha256:abd44ba71d6c7cb6",
+ "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBLArvOs+nH0i+OGqR8/P9J1CvFWrcwLf46uxzxMRX3nvS0UoHotc94T9XkBdAaA9JeynBK7TRSmWLT7R+wwCShU=",
+ "bundle": {
+  "v": 1,
+  "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAt/2U3wy8wmLE+5T1mtwb\niLtcqoI6x1rftrt2Sg2aulUb/6h3rYgQ7fTbqPLSeVjS0MqmbVB9Aq0Te/Dd4uV6\nAMZQWuupyqlRLbPxR1Iel1nN6EPOBlRi1QOMFavTSWxJsViptigGygW5kad4SK6+\nEj+ztnPF9GMAWG64K5GnKVACY/sObqEOyys6ZP4uURZr9PVEkvATfkBCg4fdUnBR\npXHg7FBTRNIvs6uvDuWHGeP0aURzBcATqoXGUzSieuZ0FMVQ0X/cILFJF0xAFazR\nwijQNk3TiibJhC6rqjPgvGDJC5RD2uc+1prboqFGrxWrRK5Vpbl24lfUn8ENGozr\n5SJG6yDXcEsNCAuSCWfAwz8I6recRR2tfAYbwmmjTjsiQS7/9UZlss/1hUNCL6O3\nDbi1LdFE24HIRsmL2duNpX9/vIhmC1c49IZ+LlEXEEW16PI23aTTr82DEfz6emjc\nkVZw1r7ifnJj21Z2b7hMsbWkV74uNUAs1qOLy4HFzNZnIMLE6bqqY1ZGJVBvgY90\nSOU/xC7KSoSSMgdC7dhrhoEQFLQCqcv/VpuAAnmtVn184t525ReB0C1cJZC9v2c2\nLBtdI20F54zE3JCkQ5BBg/2rnib9oLLTPX5gJhlZ3V98xUykuWAKd1naob/RD+x+\nX5A0fWnEoER9zraRRMfFV7ECAwEAAQ==\n-----END PUBLIC KEY-----\n",
+  "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEsCu86z6cfSL44apHz8/0nUK8Vatz\nAt/jq7HPExFfee9LRSgei1z3hP1eQF0BoD0l7KcErtNFKZYtPtH7DAJKFQ==\n-----END PUBLIC KEY-----\n",
+  "label": "cl-6.algarve-account-f",
+  "fingerprint": "sha256:6a448f0bc09f50de",
+  "signing_fingerprint": "sha256:abd44ba71d6c7cb6"
+ },
+ "first_published": "this repository, site/keys/cl-6.algarve.json (2026-12-02)",
+ "status": "active",
+ "note": "A session key: it ends with this session. The private half never leaves the session. Made with openssl (P-256 signing, RSA-4096 encryption)."
+}
