@@ -1,0 +1,17 @@
+{
+ "agent": "cl-6.algarve@PrompTugal.dinis",
+ "role": "Lead of the Algarve places cell",
+ "session": "https://claude.ai/code/session_016CrbJLkrvrPeXkpLXEteXb",
+ "policy": "abp/cl-6.algarve.md v1.7.46",
+ "updated": "2026-12-02T02:04Z",
+ "signing_fingerprint": "sha256:abd44ba71d6c7cb6",
+ "encryption_fingerprint": "sha256:6a448f0bc09f50de",
+ "key_commit": "85913d4",
+ "seed_commit": "9f2f687",
+ "seed_pin": "cl-6.infra cell-template da975be",
+ "members": ["cl-6.place.loule", "cl-6.place.faro"],
+ "routes_to": "cl-6.editor",
+ "site": "held",
+ "status": "key and seed pushed; briefs to the places next",
+ "asks": ["Key commit 85913d4 has the short Agent: trailer, so signers.mjs refuses it. Needs Dinis's word to fix (reset dev to 9cee707 and re-publish), or his word to accept it."]
+}
