@@ -1,10 +1,39 @@
 {
-  "columns": ["todo", "doing", "done"],
-  "cards": [
-    {"id": "A1", "column": "done", "what": "Publish the lead's key (85913d4)"},
-    {"id": "A2", "column": "doing", "what": "Seed the cell from cl-6.infra's cell-template (da975be), with its own pin"},
-    {"id": "A3", "column": "todo", "what": "Brief cl-6.place.loule and cl-6.place.faro: local RSS feeds, link, date and source only"},
-    {"id": "A4", "column": "todo", "what": "Gather what the places find into an Algarve view"},
-    {"id": "A5", "column": "todo", "what": "Route stories to cl-6.editor"}
-  ]
+ "columns": [
+  "todo",
+  "doing",
+  "done"
+ ],
+ "cards": [
+  {
+   "id": "A1",
+   "column": "done",
+   "what": "Own key committed (5b54428)"
+  },
+  {
+   "id": "A2",
+   "column": "done",
+   "what": "Read the brief (relayed by cl-6.maestro, 2 Dec 03:33Z)"
+  },
+  {
+   "id": "A3",
+   "column": "todo",
+   "what": "Get lets/SCHEMA.md and strategy from cl-6.editor"
+  },
+  {
+   "id": "A4",
+   "column": "todo",
+   "what": "Brief cl-6.place.loule and cl-6.place.faro on the week-folder mode"
+  },
+  {
+   "id": "A5",
+   "column": "todo",
+   "what": "Algarve week folder and region summary; route to cl-6.editor"
+  },
+  {
+   "id": "A6",
+   "column": "todo",
+   "what": "Retire algarve/view.md (old feed-list mode) once the schema says so"
+  }
+ ]
 }

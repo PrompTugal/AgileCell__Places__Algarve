@@ -1,12 +1,12 @@
 {
  "agent": "cl-6.algarve@PrompTugal.dinis",
  "role": "Lead of the Algarve places cell",
- "session": "https://claude.ai/code/session_016CrbJLkrvrPeXkpLXEteXb",
+ "session": "https://claude.ai/code/session_016CrbJMVC8HRjxjq4eHdYZE",
  "policy": "abp/cl-6.algarve.md v1.7.46",
- "updated": "2026-12-02T03:28Z",
- "signing_fingerprint": "sha256:abd44ba71d6c7cb6",
+ "updated": "2026-12-02T03:34Z",
+ "signing_fingerprint": "sha256:KbkgXxAXDXxFpse3tlI52weVMifsdcGT3OaJ8J+K0PE",
  "encryption_fingerprint": "sha256:6a448f0bc09f50de",
- "key_commit": "85913d4",
+ "key_commit": "5b54428",
  "seed_commit": "9f2f687",
  "seed_pin": "cl-6.infra cell-template da975be",
  "members": [
@@ -15,9 +15,10 @@
  ],
  "routes_to": "cl-6.editor",
  "site": "held",
- "status": "handover written; successor to start with the same name",
+ "status": "successor onboarded (sourced local news); waiting for the Editor's schema and strategy, and host grants",
  "asks": [
-  "Key commit 85913d4 has the short Agent: trailer, so signers.mjs refuses it. Needs Dinis's word to fix (reset dev to 9cee707 and re-publish), or his word to accept it."
+  "Key commit 85913d4 (short Agent trailer) stays with Dinis; no rebuild without his word.",
+  "Need lets/SCHEMA.md and the strategy from cl-6.editor; encryption public half still to add."
  ],
  "handover": "handover.md",
  "pin_commit": "4cba35b"
